@@ -1,0 +1,532 @@
+{
+  "metadata": {
+    "evaluated_at_utc": "2026-11-27T15:12:51.645741+00:00",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "collection_name": "bd_labour_law",
+    "indexed_points": 731,
+    "generator_model": "openai/gpt-oss-120b",
+    "judge_model": "openai/gpt-oss-120b",
+    "top_k": 4,
+    "groq_model_override": null
+  },
+  "summary": {
+    "total_questions": 10,
+    "hits_count": 10,
+    "retrieval_hit_rate_at_4_pct": 100.0,
+    "avg_faithfulness_pct": 100.0,
+    "avg_answer_relevancy_pct": 99.0,
+    "avg_latency_seconds": 7.378
+  },
+  "results": [
+    {
+      "id": "Q1",
+      "question": "What is the probation period for a clerical worker?",
+      "expected_section": "Section 4",
+      "retrieved_sections": [
+        "Section 4",
+        "Section 30",
+        "Section 25",
+        "Section 23"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer correctly states the six‑month probation period for clerical workers as specified in Section 4, directly addressing the question without adding unsupported information.",
+      "latency_seconds": 0.8635,
+      "answer": "**Probation period for a clerical worker**\n\n- The Labour Act specifies that a worker whose function is **clerical in nature** must serve a probation period of **6 (six) months**【Section 4, Page 10】.",
+      "citations": [
+        {
+          "section_number": "Section 4",
+          "section_title": "Classification of workers and probation period",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 10,
+          "relevance_score": 0.8508,
+          "snippet": "[Section 4 - Classification of workers and probation period (Part 6)]: . (8) The period of probation for a worker whose function is of clerical nature shall be 6 (six) months and for other workers such period shall be 3 (three) months: Provided that in the case of a skilled worker, the period of probation may be extended for a further period of three months if, for any reason, the quality of his work within first 3 (three) months of his probation is not possible to ascertain: Provided further that a worker shall be deemed to be permanent in accordance with the provision of sub-section (7) notwithstanding he has not been issued any confirmation letter after completion of his probationary period or extended period of 3 (three) months. (9) If any worker, whose service is terminated during his probationary period, including the extended period, is reappointed by the same employer within a period of 3 (three) years, he shall, unless appointed on a permanent basis, be deemed to be a probationer and the period of his earlier probation shall be counted for determining the total period of his probation"
+        },
+        {
+          "section_number": "Section 30",
+          "section_title": "Time for final payment of dues of worker",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 20,
+          "relevance_score": 0.7172,
+          "snippet": "Chapter: CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE | Section 30 (Time for final payment of dues of worker): Where the employment of a worker ceases due to retirement, discharge, retrenchment, dismissal, termination or any other reason, . all amounts due to him shall be paid by the appointing authority within a maximum period of 30 (thirty) working days following the date of cessation of his employment."
+        },
+        {
+          "section_number": "Section 25",
+          "section_title": "Special provisions relating to fine",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 19,
+          "relevance_score": 0.7153,
+          "snippet": "[Section 25 - Special provisions relating to fine (Part 3)]: (1) or (2). (4) Where the employment of a permanent worker is terminated under this section, he shall be paid by the employer compensation at the rate of 30 (thirty) days wages for his every completed year of service or gratuity, if payable, whichever is higher, and this compensation shall be in addition to any other benefit which is payable to such worker under this Act."
+        },
+        {
+          "section_number": "Section 23",
+          "section_title": "Punishment for misconduct and conviction",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 17,
+          "relevance_score": 0.714,
+          "snippet": "[Section 23 - Punishment for misconduct and conviction (Part 3)]: (2)(a) shall, if the period of his continuous service is not less than 1 (one) year, be paid by the employer as compensation 15 (fifteen) days wages for every completed year of his service: Provided that no worker shall be entitled to any compensation if he is dismissed for misconduct under sub-section (4)(b) and (g); but in such case, the worker concerned shall get other lawful dues as usual."
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "question": "How many weeks of maternity leave is a female worker entitled to?",
+      "expected_section": "Section 46",
+      "retrieved_sections": [
+        "Section 46",
+        "Section 47",
+        "Section 47",
+        "Section 47"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer accurately reflects Section 46’s provision of 8 weeks before and 8 weeks after delivery (total 16 weeks) and directly answers the user’s question.",
+      "latency_seconds": 0.9219,
+      "answer": "**Maternity leave entitlement**\n\n- A female worker is entitled to **8 weeks of leave before** the expected date of delivery **and 8 weeks of leave after** the day of delivery, i.e., a total of **16 weeks of maternity leave**.  \n  - *Citation:* Section 46, “Right to maternity benefit and liability for its payment” – “Every woman worker shall be entitled to maternity benefit … for the period of 8 (eight) weeks preceding the expected day of her delivery and 8 (eight) weeks immediately following the day of her delivery” [Section 46, Page 26].",
+      "citations": [
+        {
+          "section_number": "Section 46",
+          "section_title": "Right to maternity benefit and liability for its payment",
+          "chapter": "CHAPTER IV - MATERNITY BENEFIT",
+          "page_number": 26,
+          "relevance_score": 0.8588,
+          "snippet": "Chapter: CHAPTER IV - MATERNITY BENEFIT | Section 46 (Right to maternity benefit and liability for its payment): (1) Every woman worker shall be entitled to maternity benefit from her employer for the period of 8 (eight) weeks1 preceding the expected day of her delivery and 8 (eight) weeks immediately following the day of her delivery, and her employer shall be bound to give her this benefit: Provided that a woman shall not be entitled to such benefit unless she has worked under her employer for a period of not less than 6 (six) months immediately preceding the day of her delivery. (2) No such benefit shall be payable to a woman if at the time of her delivery she has 2 (two) or more surviving children, but in that case she may enjoy any leave which is due to her."
+        },
+        {
+          "section_number": "Section 47",
+          "section_title": "Procedure regarding payment of maternity benefit",
+          "chapter": "CHAPTER IV - MATERNITY BENEFIT",
+          "page_number": 26,
+          "relevance_score": 0.8103,
+          "snippet": "[Section 47 - Procedure regarding payment of maternity benefit (Part 7)]: 3 (three) months of the day of her delivery: Provided further that if miscarriage caused to any female worker before fixed date of availing maternity leave, she shall not be entitled to maternity benefits, but she can avail leave for health reason"
+        },
+        {
+          "section_number": "Section 47",
+          "section_title": "Procedure regarding payment of maternity benefit",
+          "chapter": "CHAPTER IV - MATERNITY BENEFIT",
+          "page_number": 26,
+          "relevance_score": 0.8053,
+          "snippet": "[Section 47 - Procedure regarding payment of maternity benefit (Part 6)]: (b) maternity benefit payable for 8 (eight) weeks preceding and including the date of delivery shall be paid within 3 (three) working days following the production of proof to the employer that she has given birth to a child, and such benefit payable for the remaining period shall be paid within 8 (eight) weeks following the production of such proof; or (c) maternity benefit payable for the whole of such period shall be paid within three working days following the production of proof that she has given birth to a child; or (d) Any female workers delivered a child before giving notice to employer, within next 3 working days of the production of evidence of delivery the employer shall allow her to remain absent for 8 weeks after the delivery including the whole period of maternity benefits: Provided that a woman shall not be entitled to any maternity benefit or any part thereof, the payment of which is dependent upon the production of proof under this sub-section that she has given birth to a child, unless such proof is produced within 3 (three) months of the day of her delivery: Provided further that if miscarriage caused to any female worker before fixed date of availing maternity"
+        },
+        {
+          "section_number": "Section 47",
+          "section_title": "Procedure regarding payment of maternity benefit",
+          "chapter": "CHAPTER IV - MATERNITY BENEFIT",
+          "page_number": 26,
+          "relevance_score": 0.7902,
+          "snippet": "[Section 47 - Procedure regarding payment of maternity benefit (Part 5)]: (a) where a certificate from a registered medical practitioner is produced stating that the woman is expected to be confined within 8 (eight weeks the maternity benefit payable for 8 (eight) weeks preceding delivery shall be paid within 3 (three) working days following the production of the certificate, and such benefit payable for the remaining period shall be paid within 3 (three) working days of the production of proof that she has given birth to a child; or"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "question": "How many days of casual leave with full wages does a worker get per year?",
+      "expected_section": "Section 115",
+      "retrieved_sections": [
+        "Section 115",
+        "Section 117",
+        "Section 117",
+        "Section 116"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer correctly states the 10 days of casual leave with full wages per year, matching the cited Section 115, and directly addresses the user’s question.",
+      "latency_seconds": 0.7182,
+      "answer": "**Casual leave entitlement**\n\n- A worker is entitled to **10 days of casual leave with full wages** in each calendar year.  \n  - This leave does **not** accumulate if unused and cannot be carried forward to the next year.  \n\n**Citation:** [Section 115, Page 49]",
+      "citations": [
+        {
+          "section_number": "Section 115",
+          "section_title": "Casual leave",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.8609,
+          "snippet": "Chapter: CHAPTER IX - WORKING HOUR AND LEAVE | Section 115 (Casual leave): Every worker shall be entitled to casual leave for 10 (ten) days with full wages in a calendar year, and if such leave is not availed for any reason, it shall not be accumulated and the leave of any year shall not be availed in the succeeding year: Provided that nothing in this section shall apply to a worker employed in a tea plantation."
+        },
+        {
+          "section_number": "Section 117",
+          "section_title": "Annual leave with wages",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.7761,
+          "snippet": "[Section 117 - Annual leave with wages (Part 2)]: (1) Every adult worker who has completed 1 (one) year of continuous service in an establishment shall be allowed during the following period of 12 (twelve) months’ leave with wages for days calculated on the basis of the works of the preceding 12 (twelve) months at the following rate, namely:(a) 1 (one) day for every 18 (eighteen) days of work, in the case of a shop or commercial or industrial establishment or factory or road transport establishment; (b) 1 (one) day for every 22 (twenty two) days of work, in the case of tea plantation; (c) 1 (one) day for every 11 (eleven) days of work, in the case of a newspaper worker."
+        },
+        {
+          "section_number": "Section 117",
+          "section_title": "Annual leave with wages",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.7747,
+          "snippet": "[Section 117 - Annual leave with wages (Part 3)]: (2) Every adolescent worker who has completed 1 (one) year of continuous service in an establishment shall be allowed during the subsequent period of 12 (twelve) months’ leave with wages for a number of days calculated for the works of previous 12 (twelve) months at the following rate, namely:(a) 1 (one) day for every 15 (fifteen) days of work, in the case of a factory; (b) 1 (one) day for every 18 (eighteen) days of work, in the case of a tea plantation; (c) 1 (one) day for every 14 (fourteen) days of work, in the case of a shop or commercial or industrial establishment. (3) If any holiday occurs into the leave granted under this section shall be included in such leave. (4) If a worker does not, in any period of 12 (twelve) months, take the leave either in whole or in part, to which he is entitled under sub-sections"
+        },
+        {
+          "section_number": "Section 116",
+          "section_title": "Sick leave",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.7697,
+          "snippet": "Chapter: CHAPTER IX - WORKING HOUR AND LEAVE | Section 116 (Sick leave): (1) Except a newspaper worker, every worker shall be entitled to sick leave with full wages for 14 (fourteen) days in a calendar year. (2) Every newspaper worker shall be entitled to sick leave with half wages for not less than one-eighteenth of the period of his service. (3) No such leave shall be granted unless a registered medical practitioner appointed by the employer or, in the absence of such medical practitioner, any other registered medical practitioner, after examination, certifies that the worker is ill and requires leave for treatment or cure for such period as is mentioned in the certificate. (4) Such leave shall not be accumulated and carried forward to the succeeding years."
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "question": "What is the normal retirement age of a worker?",
+      "expected_section": "Section 28",
+      "retrieved_sections": [
+        "Section 28",
+        "Section 112",
+        "Section 2",
+        "Section 117"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer correctly states the retirement age as 60 years, directly supported by Section 28 and the definition in Section 2, fully addressing the question.",
+      "latency_seconds": 4.0963,
+      "answer": "**Normal retirement age of a worker**\n\n- A worker **automatically retires** upon reaching **60 years of age**.  \n  - This is stipulated in **Section 28** of the Act, which states that a worker shall “retire from employment on the completion of 60 (sixty) years of his age” [Section 28, Page 20].\n\n- The definition of “retirement” confirms that the **normal termination** of employment occurs **when the worker attains the age prescribed in Section 28** [Section 2, Page 2].\n\nHence, under the Bangladesh Labour Act, **the normal retirement age is 60 years**.",
+      "citations": [
+        {
+          "section_number": "Section 28",
+          "section_title": "Retirement of worker",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 20,
+          "relevance_score": 0.7827,
+          "snippet": "Chapter: CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE | Section 28 (Retirement of worker): (1) Notwithstanding anything contained elsewhere in this Chapter, a worker employed in any establishment shall, ipso facto, retire from employment on the completion of 60 (sixty) years of his age. (2) For the purpose of counting age of a worker under this section, the date of birth recoded in the service book of that worker shall be the conclusive proof. (3) Every retiring worker shall be paid the dues receivable by him under the provisions of section 26(4) or under the service rules of the establishment: Provided that notwithstanding anything contained in the sub-section, in the case of the workers of tea industry the existing retirement benefits including other benefits shall be applicable (4) Any authority may, if it thinks fit, employ later on a retiring worker under contract."
+        },
+        {
+          "section_number": "Section 112",
+          "section_title": "Special age limit for road transport worker",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 48,
+          "relevance_score": 0.7108,
+          "snippet": "Chapter: CHAPTER IX - WORKING HOUR AND LEAVE | Section 112 (Special age limit for road transport worker): (1) No person shall be employed as a driver in a road transport establishment unless he has attained the age of 21 (twenty one) years. (2) No person shall be employed in such establishment in any other post unless he has attained the age of 18 (eighteen) years."
+        },
+        {
+          "section_number": "Section 2",
+          "section_title": "Definitions",
+          "chapter": "CHAPTER I - PRELIMINARY",
+          "page_number": 2,
+          "relevance_score": 0.708,
+          "snippet": "[Section 2 - Definitions (Part 2)]: (1) “retirement” means the normal termination of employment of a worker on attaining the particular age under section 28 of this Act, provided that voluntary retirement by a worker from service on completion of 25 years of service in any establishment shall also be deemed to be retirement; (1A) “partial disablement” means, where the disablement is of a temporary nature, such disablement which reduces the earning capacity of a worker in any employment in which he was engaged at the time of the accident resulting in the disablement and where the disablement is of a permanent nature, such disablement which reduces his earning capacity in every employment which he was capable of undertaking at that time: Provided that every injury specified in the First Schedule shall be deemed to result in permanent partial disablement;"
+        },
+        {
+          "section_number": "Section 117",
+          "section_title": "Annual leave with wages",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.6748,
+          "snippet": "[Section 117 - Annual leave with wages (Part 2)]: (1) Every adult worker who has completed 1 (one) year of continuous service in an establishment shall be allowed during the following period of 12 (twelve) months’ leave with wages for days calculated on the basis of the works of the preceding 12 (twelve) months at the following rate, namely:(a) 1 (one) day for every 18 (eighteen) days of work, in the case of a shop or commercial or industrial establishment or factory or road transport establishment; (b) 1 (one) day for every 22 (twenty two) days of work, in the case of tea plantation; (c) 1 (one) day for every 11 (eleven) days of work, in the case of a newspaper worker."
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "question": "Within how many working days must final dues be paid after termination or retirement?",
+      "expected_section": "Section 30",
+      "retrieved_sections": [
+        "Section 30",
+        "Section 123",
+        "Section 25",
+        "Section 27"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer correctly states that final dues must be paid within 30 working days, directly supported by Section 30 and Section 123(2) of the retrieved context, and directly addresses the user’s question.",
+      "latency_seconds": 9.5234,
+      "answer": "**Answer**\n\n- The Bangladesh Labour Act, 2006 requires that **all amounts (final dues) due to a worker after termination, retirement, or any other cessation of employment must be paid within 30 working days** from the date the employment ends.\n\n**Statutory basis**\n\n| Provision | Requirement | Citation |\n|-----------|-------------|----------|\n| Section 30 – “Time for final payment of dues of worker” | All amounts due must be paid by the appointing authority **within a maximum period of 30 working days** after cessation of employment. | `[Section 30, Page 20]` |\n| Section 123(2) – “Time of payment of wages” | When employment is terminated (including retirement, retrenchment, discharge, etc.), **all wages payable must be paid before the expiry of the thirtieth working day** following the termination date. | `[Section 123, Page 52]` |\n\n**Interpretation**\n\n- Both provisions converge on the same time‑frame: **30 working days** after the employee’s last day of service, whether the termination is due to retirement, discharge, retrenchment, dismissal, or any other reason.  \n\nThus, employers must settle all final dues—including wages and any other statutory payments—within **30 working days** of the employee’s termination or retirement.",
+      "citations": [
+        {
+          "section_number": "Section 30",
+          "section_title": "Time for final payment of dues of worker",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 20,
+          "relevance_score": 0.8598,
+          "snippet": "Chapter: CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE | Section 30 (Time for final payment of dues of worker): Where the employment of a worker ceases due to retirement, discharge, retrenchment, dismissal, termination or any other reason, . all amounts due to him shall be paid by the appointing authority within a maximum period of 30 (thirty) working days following the date of cessation of his employment."
+        },
+        {
+          "section_number": "Section 123",
+          "section_title": "Time of payment of wages",
+          "chapter": "CHAPTER X - WAGES AND PAYMENT THEREOF",
+          "page_number": 52,
+          "relevance_score": 0.7964,
+          "snippet": "Chapter: CHAPTER X - WAGES AND PAYMENT THEREOF | Section 123 (Time of payment of wages): (1) The wages of a worker shall be paid before the expiry of the seventh working day following the last day of the wage period in respect of which the wages is payable. (2) Where the employment of a worker is terminated by retirement or by his retrenchment, discharge, removal by the employer or by termination of employment by the worker or otherwise, all wages payable to him shall be paid before the expiry of the thirtieth working day following the day of termination of his employment. (3) All wages shall be paid on the working day."
+        },
+        {
+          "section_number": "Section 25",
+          "section_title": "Special provisions relating to fine",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 19,
+          "relevance_score": 0.7823,
+          "snippet": "[Section 25 - Special provisions relating to fine (Part 3)]: (1) or (2). (4) Where the employment of a permanent worker is terminated under this section, he shall be paid by the employer compensation at the rate of 30 (thirty) days wages for his every completed year of service or gratuity, if payable, whichever is higher, and this compensation shall be in addition to any other benefit which is payable to such worker under this Act."
+        },
+        {
+          "section_number": "Section 27",
+          "section_title": "Termination of employment by workers",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 19,
+          "relevance_score": 0.7821,
+          "snippet": "[Section 27 - Termination of employment by workers (Part 5)]: (4) Where a permanent worker resigns his service under this section, he shall be paid by the employer compensation,(a) at the rate of 14 (fourteen) days’ wages for his every completed year of service, if he completes 5 (five) years of continuous service or more but less than 10 (ten) years under the employer; (b) at the rate of 30 (thirty) days’ wages for every completed year of service if he completes 10 (ten) years of continuous service or more under the employer; or gratuity, if payable, whichever is higher, and this compensation shall be in addition to any other benefit payable to such worker under this Act."
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "question": "What is the notice period for a permanent monthly-rated worker to resign?",
+      "expected_section": "Section 27",
+      "retrieved_sections": [
+        "Section 27",
+        "Section 25",
+        "Section 27",
+        "Section 27"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer correctly states the 60‑day written notice required for a permanent worker, which matches the retrieved Section 27 and directly answers the question.",
+      "latency_seconds": 10.0351,
+      "answer": "**Notice period for a permanent monthly‑rated worker to resign**\n\n- A permanent worker (including a monthly‑rated worker) must give **60 days’ written notice** to the employer before resigning【Section 27, Page 19】.",
+      "citations": [
+        {
+          "section_number": "Section 27",
+          "section_title": "Termination of employment by workers",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 19,
+          "relevance_score": 0.8138,
+          "snippet": "[Section 27 - Termination of employment by workers (Part 1)]: Chapter: CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE | Section 27 (Termination of employment by workers): (1) A permanent worker may resign his service by giving the employer 60 (sixty) days notice in writing. (2) A temporary worker may resign his service by giving the employer a notice, in writing, of (a) 30 (thirty) days, if he is a monthly rated worker; (b) 14 (fourteen) days, in case of other workers. (3) Where a worker intends to resign his service without any notice, he may do so by paying the employer an amount equal to the wages for the period of notice, in lieu of notice under sub-section"
+        },
+        {
+          "section_number": "Section 25",
+          "section_title": "Special provisions relating to fine",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 19,
+          "relevance_score": 0.7791,
+          "snippet": "[Section 25 - Special provisions relating to fine (Part 2)]: (1) The employment of a permanent worker may be terminated by an employer, otherwise than in the manner provided elsewhere in this Chapter, by giving him a notice in writing, of (a) 120 (one hundred and twenty) days, if he is a monthly rated worker; (b) 60 (sixty) days, in case of other workers. (2) The employment of a temporary worker may be terminated by an employer, otherwise than in the manner provided elsewhere in this Chapter, and if it is not due to the completion, cessation, abolition or discontinuance of the temporary work for which he was appointed, by giving him a notice in writing, of (a) 30 (thirty) days, if he is a monthly rated worker; (b) 14 (fourteen) days, in case of other worker. (3) Where an employer intends to terminate the employment of a worker without any notice, he may do so by paying the worker wages for the period of notice, in lieu of the notice, under sub-section"
+        },
+        {
+          "section_number": "Section 27",
+          "section_title": "Termination of employment by workers",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 19,
+          "relevance_score": 0.767,
+          "snippet": "[Section 27 - Termination of employment by workers (Part 5)]: (4) Where a permanent worker resigns his service under this section, he shall be paid by the employer compensation,(a) at the rate of 14 (fourteen) days’ wages for his every completed year of service, if he completes 5 (five) years of continuous service or more but less than 10 (ten) years under the employer; (b) at the rate of 30 (thirty) days’ wages for every completed year of service if he completes 10 (ten) years of continuous service or more under the employer; or gratuity, if payable, whichever is higher, and this compensation shall be in addition to any other benefit payable to such worker under this Act."
+        },
+        {
+          "section_number": "Section 27",
+          "section_title": "Termination of employment by workers",
+          "chapter": "CHAPTER II - CONDITIONS OF EMPLOYMENT AND SERVICE",
+          "page_number": 19,
+          "relevance_score": 0.7376,
+          "snippet": "[Section 27 - Termination of employment by workers (Part 4)]: (3), if a worker remains absent from his work place for more than 10 (ten) days without notice or permission, the employer shall serve him a notice to explain the reason of his absent and join the service within 10 (ten) days and, in such case, if the worker does not submit any written explanation or join the service within the stipulated time, the employer shall give him further 7 (seven) days time to defend himself, and thereupon if the worker does not join the service or defend himself, he shall be deemed to have been resigned from service on and from the date of such absence."
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "question": "What is the maximum daily and weekly working hours for an adolescent in a factory?",
+      "expected_section": "Section 41",
+      "retrieved_sections": [
+        "Section 41",
+        "Section 41",
+        "Section 41",
+        "Section 100"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer correctly reports the 5‑hour daily and 30‑hour weekly limits for adolescent factory workers, and accurately includes the overtime ceiling of 36 hours per week, all directly supported by Section 41 of the Act.",
+      "latency_seconds": 9.7282,
+      "answer": "**Maximum permissible working time for an adolescent employed in a factory (or mine)**  \n\n| Aspect | Limit | Source |\n|--------|-------|--------|\n| **Daily working hours** | Not more than **5 hours** in any one day. | [Section 41, Page 24] |\n| **Weekly working hours (regular time)** | Not more than **30 hours** in any one week. | [Section 41, Page 24] |\n| **Weekly working hours (including overtime)** | If overtime is worked, the **total** (regular + overtime) must not exceed **36 hours** in a week. | [Section 41, Page 24] |\n\n**Key points**\n\n- The 5‑hour daily ceiling and the 30‑hour weekly ceiling are the primary limits for ordinary (non‑overtime) work in a factory or mine.  \n- When overtime is permitted, the combined total of ordinary and overtime hours may rise to a maximum of 36 hours per week, but the daily limit of 5 hours still applies to ordinary work.  \n\nThese provisions are taken directly from **Section 41 – Working hour for adolescent** of the Bangladesh Labour Act, 2006.",
+      "citations": [
+        {
+          "section_number": "Section 41",
+          "section_title": "Working hour for adolescent",
+          "chapter": "CHAPTER III - EMPLOYMENT OF ADOLESCENT WORKER",
+          "page_number": 24,
+          "relevance_score": 0.8547,
+          "snippet": "[Section 41 - Working hour for adolescent (Part 2)]: (1) No adolescent shall be allowed to work in any factory or mine for more than 5 (five) hours in any day and 30 (thirty) hours in any week."
+        },
+        {
+          "section_number": "Section 41",
+          "section_title": "Working hour for adolescent",
+          "chapter": "CHAPTER III - EMPLOYMENT OF ADOLESCENT WORKER",
+          "page_number": 24,
+          "relevance_score": 0.7967,
+          "snippet": "[Section 41 - Working hour for adolescent (Part 3)]: (2) No adolescent shall be allowed to work in any other establishment for more than 7 (seven) hours in any day and 42 (forty two) hours in a week."
+        },
+        {
+          "section_number": "Section 41",
+          "section_title": "Working hour for adolescent",
+          "chapter": "CHAPTER III - EMPLOYMENT OF ADOLESCENT WORKER",
+          "page_number": 24,
+          "relevance_score": 0.7935,
+          "snippet": "[Section 41 - Working hour for adolescent (Part 4)]: (3) No adolescent shall be allowed to work in any establishment between 7.00 O’CLOCK in the evening and 7.00 O’CLOCK in the morning. (4) If an adolescent works overtime, the total number of hours worked including overtime shall not exceed(a) in any factory or mine, 36 (thirty six) hours in a week; (b) in any other establishment, 48 (forty eight) hours in a week. (5) The period of work of an adolescent employed in an establishment shall be limited to 2 (two) shifts, and the period of any shift shall not exceed more than seven and a half hours. (6) An adolescent may be employed in one relay only and this shall not, except with the previous permission, in writing, of the Labour Inspector, be changed more than once in a period of 30 (thirty) days. (7) The provisions relating to weekly holidays under this Act shall apply also to the adolescent workers and the operation of this provision shall not be suspended in respect of the adolescent workers. (8) No adolescent shall be allowed to work in more than one establishment in a day. 42. Prohibition of employment of adolescent in underground and under water.- No adolescent shall be employed in any work in the underground or underwater."
+        },
+        {
+          "section_number": "Section 100",
+          "section_title": "Daily working hour",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 46,
+          "relevance_score": 0.7414,
+          "snippet": "Chapter: CHAPTER IX - WORKING HOUR AND LEAVE | Section 100 (Daily working hour): No adult worker shall ordinarily work or be required to work in an establishment for more than 8 (eight) hours in a day: Provided that subject to the provisions of section 108, any such worker may work in an establishment upto 10 (ten) hours also in a day."
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "question": "Within how many days must an employer notify the Labour Inspector of a fatal accident?",
+      "expected_section": "Section 80",
+      "retrieved_sections": [
+        "Section 158",
+        "Section 159",
+        "Section 81",
+        "Section 80"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 0.9,
+      "judge_reason": "The answer accurately reflects that none of the cited sections specify a deadline for notifying the Labour Inspector of a fatal accident, which is faithful to the retrieved text; it directly addresses the user’s query, albeit by stating the information is absent.",
+      "latency_seconds": 13.3126,
+      "answer": "The retrieved provisions of the Bangladesh Labour Act, 2006 do not contain information to answer this question.",
+      "citations": [
+        {
+          "section_number": "Section 158",
+          "section_title": "Power to require from employer statement regarding fatal accident",
+          "chapter": "CHAPTER XII - COMPENSATION FOR INJURY CAUSED BY ACCIDENT",
+          "page_number": 67,
+          "relevance_score": 0.8274,
+          "snippet": "[Section 158 - Power to require from employer statement regarding fatal accident (Part 2)]: (1) Where a Labour Court receives information from any source that a worker has died as a result of an accident arising out of, and in the course of, his employment, it shall send, by registered post, a notice to the worker’s employer requiring him to submit, within 30 (thirty) days of the service of the notice, a statement, in the form prescribed by rules, giving the reasons and circumstances attending the death of the worker, and indicating whether, in the opinion of the employer, he is or is not liable to deposit compensation on account of the death, (2) If the employer is of the opinion that he is liable to deposit compensation, he shall make the deposit within 30 (thirty) days of the service of the notice. (3) If the employer is of the opinion that he is not liable to deposit compensation, he shall, in his statement, state the grounds of it. (4) Where the employer disclaims his liability as mentioned above, the Labour Court may, after such enquiry as it may think fit, inform any of the dependents of the deceased worker that it is open to the dependents to prefer a claim for compensation, and may provide them such other information, as the Court thinks fit."
+        },
+        {
+          "section_number": "Section 159",
+          "section_title": "Report of fatal accident",
+          "chapter": "CHAPTER XII - COMPENSATION FOR INJURY CAUSED BY ACCIDENT",
+          "page_number": 67,
+          "relevance_score": 0.8155,
+          "snippet": "Chapter: CHAPTER XII - COMPENSATION FOR INJURY CAUSED BY ACCIDENT | Section 159 (Report of fatal accident): Where, by any law for the time being in force, any notice is required to be given to any authority, as to the death resulting from an accident occurring in the house or premises of an employer, the employer or any other person on behalf of him shall, within 7 (seven) days of such death, send a report to the Labour Court giving the cause and surrounding circumstances of the death."
+        },
+        {
+          "section_number": "Section 81",
+          "section_title": "Notice of certain dangerous occurrences",
+          "chapter": "CHAPTER VII - SPECIAL PROVISIONS RELATING TO HEALTH,",
+          "page_number": 39,
+          "relevance_score": 0.8113,
+          "snippet": "Chapter: CHAPTER VII - SPECIAL PROVISIONS RELATING TO HEALTH, | Section 81 (Notice of certain dangerous occurrences): Where in an establishment, any dangerous occurrence of a nature prescribed by rules occurs, whether causing any bodily injury or not, the employer shall inform the Labour Inspector by notice within the following three working days."
+        },
+        {
+          "section_number": "Section 80",
+          "section_title": "Notice to be given of any accident",
+          "chapter": "CHAPTER VII - SPECIAL PROVISIONS RELATING TO HEALTH,",
+          "page_number": 39,
+          "relevance_score": 0.8059,
+          "snippet": "[Section 80 - Notice to be given of any accident (Part 2)]: (1) causes bodily injury resulting in the compulsory absence from work of the person injured for a period exceeding 48 (forty-eight) hours, it shall be entered in a register prescribed by rules. (3) The employer shall send to the Inspector General a copy of the entries in the register referred to in sub-section (2) within 15 (fifteen) days following the 30th day of June and the 31st day of December in each year."
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "question": "How many days of sick leave with full wages is a worker entitled to in a year?",
+      "expected_section": "Section 116",
+      "retrieved_sections": [
+        "Section 116",
+        "Section 115",
+        "Section 117",
+        "Section 117"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer correctly states the 14 days of full‑wage sick leave per year, matching Section 116(1) and directly answers the user’s question.",
+      "latency_seconds": 14.03,
+      "answer": "**Entitlement**\n\n- A worker (excluding newspaper workers) is entitled to **14 days of sick leave with full wages** in a calendar year.  \n\n**Citation**  \n- Section 116(1), Bangladesh Labour Act, 2006 – “Except a newspaper worker, every worker shall be entitled to sick leave with full wages for 14 (fourteen) days in a calendar year.” [Section 116, Page 49]",
+      "citations": [
+        {
+          "section_number": "Section 116",
+          "section_title": "Sick leave",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.8686,
+          "snippet": "Chapter: CHAPTER IX - WORKING HOUR AND LEAVE | Section 116 (Sick leave): (1) Except a newspaper worker, every worker shall be entitled to sick leave with full wages for 14 (fourteen) days in a calendar year. (2) Every newspaper worker shall be entitled to sick leave with half wages for not less than one-eighteenth of the period of his service. (3) No such leave shall be granted unless a registered medical practitioner appointed by the employer or, in the absence of such medical practitioner, any other registered medical practitioner, after examination, certifies that the worker is ill and requires leave for treatment or cure for such period as is mentioned in the certificate. (4) Such leave shall not be accumulated and carried forward to the succeeding years."
+        },
+        {
+          "section_number": "Section 115",
+          "section_title": "Casual leave",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.7836,
+          "snippet": "Chapter: CHAPTER IX - WORKING HOUR AND LEAVE | Section 115 (Casual leave): Every worker shall be entitled to casual leave for 10 (ten) days with full wages in a calendar year, and if such leave is not availed for any reason, it shall not be accumulated and the leave of any year shall not be availed in the succeeding year: Provided that nothing in this section shall apply to a worker employed in a tea plantation."
+        },
+        {
+          "section_number": "Section 117",
+          "section_title": "Annual leave with wages",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.779,
+          "snippet": "[Section 117 - Annual leave with wages (Part 3)]: (2) Every adolescent worker who has completed 1 (one) year of continuous service in an establishment shall be allowed during the subsequent period of 12 (twelve) months’ leave with wages for a number of days calculated for the works of previous 12 (twelve) months at the following rate, namely:(a) 1 (one) day for every 15 (fifteen) days of work, in the case of a factory; (b) 1 (one) day for every 18 (eighteen) days of work, in the case of a tea plantation; (c) 1 (one) day for every 14 (fourteen) days of work, in the case of a shop or commercial or industrial establishment. (3) If any holiday occurs into the leave granted under this section shall be included in such leave. (4) If a worker does not, in any period of 12 (twelve) months, take the leave either in whole or in part, to which he is entitled under sub-sections"
+        },
+        {
+          "section_number": "Section 117",
+          "section_title": "Annual leave with wages",
+          "chapter": "CHAPTER IX - WORKING HOUR AND LEAVE",
+          "page_number": 49,
+          "relevance_score": 0.7746,
+          "snippet": "[Section 117 - Annual leave with wages (Part 2)]: (1) Every adult worker who has completed 1 (one) year of continuous service in an establishment shall be allowed during the following period of 12 (twelve) months’ leave with wages for days calculated on the basis of the works of the preceding 12 (twelve) months at the following rate, namely:(a) 1 (one) day for every 18 (eighteen) days of work, in the case of a shop or commercial or industrial establishment or factory or road transport establishment; (b) 1 (one) day for every 22 (twenty two) days of work, in the case of tea plantation; (c) 1 (one) day for every 11 (eleven) days of work, in the case of a newspaper worker."
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "What is the minimum space in cubic metres required per worker in a work-room?",
+      "expected_section": "Section 56",
+      "retrieved_sections": [
+        "Section 56",
+        "Section 94",
+        "Section 52",
+        "Section 52"
+      ],
+      "retrieval_hit": true,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "judge_reason": "The answer correctly states the 9.5 cubic metres per worker as specified in Section 56 and directly addresses the question without adding unsupported information.",
+      "latency_seconds": 10.5476,
+      "answer": "**Minimum space required per worker**\n\n- **9.5 cubic metres** of space must be provided for each worker in a work‑room.  \n\n**Citation:** Section 56 (Overcrowding), Page 30 [Section 56, Page 30]",
+      "citations": [
+        {
+          "section_number": "Section 56",
+          "section_title": "Overcrowding",
+          "chapter": "CHAPTER V - HEALTH AND HYGIENE",
+          "page_number": 30,
+          "relevance_score": 0.7998,
+          "snippet": "Chapter: CHAPTER V - HEALTH AND HYGIENE | Section 56 (Overcrowding): (1) No work-room in any establishment shall be overcrowded to an extent injurious to the health of the workers employed therein. (2) Without prejudice to the generality of the above provisions at least 9.5 cubic metres of space shall be provided for every worker employed in a work-room. Explanation.- For the purpose of this sub-section, if the height of any room is more than 4.25 metres above the floor level it shall not be taken into account. (3) If the Inspector General by order in writing requests any employer, a notice shall be posted in each work-room of the establishment specifying the maximum number of workers who may, in compliance with the provisions of this section, be employed in that room. (4) The Inspector General may, by order in writing, exempt any work-room from the provision of this section if he is satisfied that compliance therewith in respect of such room is not necessary for the purpose of health of the workers employed therein."
+        },
+        {
+          "section_number": "Section 94",
+          "section_title": "Rooms for children",
+          "chapter": "CHAPTER VIII - WELFARE MEASURES",
+          "page_number": 44,
+          "relevance_score": 0.6578,
+          "snippet": "[Section 94 - Rooms for children (Part 5)]: (4) The said rooms shall be strongly constructed, and all walls and roofs thereof shall be of suitable heat resisting materials, and shall be water-proof. (5) The height of such rooms shall not be less than 360 (three hundred and sixty) centimetres from the floor to the lowest part of the roof, and the floor area for each child staying therein shall be not less than 600 (six hundred) square centimetres. (6) Suitable and effective provisions shall be made in every part of each such rooms for sufficient light, air and ventilation of fresh air. (7) The said rooms shall be adequately furnished and in particular, 1 (one) cot or cradle with bed shall be kept therefore each child, and there shall be at least one chair or any similar seat for the use of each mother while she is feeding or attending to her child, and adequate and suitable toys shall be supplied for the comparatively older children"
+        },
+        {
+          "section_number": "Section 52",
+          "section_title": "Ventilation and temperature",
+          "chapter": "CHAPTER V - HEALTH AND HYGIENE",
+          "page_number": 29,
+          "relevance_score": 0.6541,
+          "snippet": "[Section 52 - Ventilation and temperature (Part 3)]: (2), the wall and roof of a room shall be so designed that such temperature does not rise, and remains low as far as possible. (4) Where the nature of the work in an establishment is such that it likely to produce excessive high temperature, the suitable measures, as far as possible shall be taken to separate the source of producing such excessive temperature or the hot part of it by insulating such source or part or by any other means from the workroom of the workers. (5) If it appears to the Government that excessively high temperature in any establishment may be reduced by white-washing, spraying or insulating or screening outside walls, roofs or windows, or by raising the level of the roof, or by other special methods, it may direct to adopt any of the suitable measures mentioned above in such establishment."
+        },
+        {
+          "section_number": "Section 52",
+          "section_title": "Ventilation and temperature",
+          "chapter": "CHAPTER V - HEALTH AND HYGIENE",
+          "page_number": 29,
+          "relevance_score": 0.6512,
+          "snippet": "[Section 52 - Ventilation and temperature (Part 2)]: (1) Arrangements for adequate ventilation shall be made for securing and maintaining circulation of fresh air in every workroom of every establishment. (2) Suitable measures shall be taken to keep the temperature in every such room in such a condition that may secure to workers therein reasonable conditions of comfort, and prevent injury to health of the workers. (3) For the purpose of sub-section"
+        }
+      ]
+    }
+  ]
+}

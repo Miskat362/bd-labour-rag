@@ -1,0 +1,36 @@
+# Environment variables & secrets (CRITICAL)
+.env
+*.env
+!.env.example
+
+# Python artifacts
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Temporary archives & OS files
+*.zip
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Track pre-built local Qdrant vector store (3.5 MB) and cleaned Act JSON (496 KB)
+!backend/qdrant_bd_labour_db/
+!backend/data/
+!backend/data/bd_labour_act_2006_full.json
+backend/qdrant_bd_labour_db/.lock
