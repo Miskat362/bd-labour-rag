@@ -64,6 +64,16 @@ An enterprise-grade, full-stack **Retrieval-Augmented Generation (RAG)** legal a
 
 ---
 
+## Engineering Documentation
+
+Deep-dive technical documentation is available in the [`docs/`](docs/) directory:
+
+- [**System Architecture (`docs/ARCHITECTURE.md`)**](docs/ARCHITECTURE.md) — Offline ETL pipeline, online retrieval/generation flow, ASCII architecture diagram, and 4GB RAM Linux optimizations.
+- [**Data Pipeline & Chunking (`docs/DATA_PIPELINE.md`)**](docs/DATA_PIPELINE.md) — Regex section parser, multi-page header injection (e.g., *Section 2: Definitions*), and JSON/Qdrant payload schemas.
+- [**Security & Evaluation (`docs/SECURITY_AND_EVALUATION.md`)**](docs/SECURITY_AND_EVALUATION.md) — Zero-dependency PII redaction guardrail (`privacy.py`), anti-hallucination prompting, and LLM-as-a-Judge benchmark methodology.
+
+---
+
 ## Automated Evaluation Metrics
 
 Evaluated against a **10-question Golden HR & Legal Benchmark** using [`backend/evaluate.py`](backend/evaluate.py) (`top_k=4`, `openai/gpt-oss-120b` generator & `temperature=0.0` LLM-as-a-Judge). Full per-query results are saved in [`backend/evaluation_report.json`](backend/evaluation_report.json).
@@ -112,9 +122,14 @@ bd-labour-rag/
 │   ├── evaluation_report.json       # Benchmark output metrics
 │   ├── .env.example                 # Environment variable template
 │   └── requirements.txt
+├── docs/
+│   ├── ARCHITECTURE.md              # Offline/online pipeline & 4GB RAM optimizations
+│   ├── DATA_PIPELINE.md             # Regex parser, chunking & JSON/Qdrant schemas
+│   └── SECURITY_AND_EVALUATION.md   # PII guardrail, prompt safety & benchmark report
 ├── frontend/                        # React + Vite + TypeScript + Tailwind CSS UI
 │   ├── src/
 │   ├── package.json
+│   ├── pnpm-lock.yaml
 │   └── vite.config.ts
 ├── screenshots/                     # UI screenshots for documentation
 └── README.md
@@ -126,7 +141,7 @@ bd-labour-rag/
 
 ### Prerequisites
 - **Python 3.11+**
-- **Node.js 20+** and **npm**
+- **Node.js 20+** and **pnpm**
 - A **Groq Cloud API Key** ([console.groq.com](https://console.groq.com/))
 
 ### 1. Clone the Repository
@@ -156,7 +171,7 @@ Verify health at `http://127.0.0.1:8000/api/health`.
 Open a new terminal from the project root:
 ```bash
 cd frontend
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 Open `http://localhost:5173` in your browser. Vite proxies `/api/*` requests directly to `http://127.0.0.1:8000`.

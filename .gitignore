@@ -2,10 +2,12 @@
 .env
 *.env
 !.env.example
+!backend/.env.example
 
 # Python artifacts
 venv/
 .venv/
+backend/venv/
 env/
 __pycache__/
 *.py[cod]
@@ -14,7 +16,8 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Node / Frontend artifacts
+# Node / pnpm / Frontend artifacts
+.pnpm-store/
 frontend/node_modules/
 frontend/dist/
 frontend/.vite/
@@ -29,8 +32,9 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Track pre-built local Qdrant vector store (3.5 MB) and cleaned Act JSON (496 KB)
+# Track pre-built local Qdrant vector store (3.5 MB), cleaned Act JSON (496 KB), and pnpm lockfile
 !backend/qdrant_bd_labour_db/
 !backend/data/
 !backend/data/bd_labour_act_2006_full.json
+!frontend/pnpm-lock.yaml
 backend/qdrant_bd_labour_db/.lock
